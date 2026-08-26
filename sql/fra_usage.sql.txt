@@ -1,0 +1,7 @@
+SELECT
+    name,
+    space_limit,
+    space_used,
+    ROUND((space_used / space_limit) * 100, 2) AS used_percent
+FROM
+    v$recovery_file_dest;
